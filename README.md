@@ -5,7 +5,7 @@ I am a **BS Artificial Intelligence** undergraduate at **Sindh Madressatul Islam
 - 🔭 Currently building: **AI Automation Bots & End-to-End ML Portals**
 - 🌱 Exploring: **LLMs, RAG Pipelines, FastAPI, and Predictive Analytics**
 - 💼 Open to: **AI / Machine Learning Internships & Junior Python Developer Roles**
-- 📫 Reach me at: **mrpardeepkumar847@gmail.com**
+- 📫 Reach me at: **pardeepkumarsumbhawani60@gmail.com**
 
 ---
 
